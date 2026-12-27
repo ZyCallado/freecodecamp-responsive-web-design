@@ -20,4 +20,6 @@ A checklist of my progress through the major projects:
 ## About
 All projects in this repository are my own implementations of the challenges provided by freeCodeCamp as part of my learning journey.
 
+The designs are inspired by freeCodeCamp's project examples and reference materials. While I aim to recreate their general appearance, the HTML and CSS implementations are my own.
+
 **freeCodeCamp Profile:** [zycallado](https://www.freecodecamp.org/zycallado)
