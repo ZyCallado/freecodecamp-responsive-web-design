@@ -1,26 +1,23 @@
-# freeCodeCamp Certification Projects
+# freeCodeCamp - Responsive Web Design
 
-This repository contains my solutions to the certification projects I completed while working through the freeCodeCamp curriculum.
+My solutions for the major projects (i.e., projects previously required as **"Certification Projects"**) in freeCodeCamp's **Responsive Web Design** curriculum.
 
-The goal of this repository is to document my learning journey, strengthen my programming skills, and showcase the projects I build along the way.
+[freeCodeCamp - Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9/)
 
-## Certifications & Projects
+Each project demonstrates core HTML and CSS concepts, focusing on building accessible, responsive web pages that satisfy freeCodeCamp's functional 
+requirements and design specifications.
 
-### Responsive Web Design (HTML & CSS)
+## Projects
+A checklist of my progress through the major projects:
 - [x] Survey Form
 - [x] Page of Playing Cards
-- [x] Tribute Page
+- [x] Tribute Page *(Legacy Responsive Web Design V8)*
 - [x] Book Inventory App
 - [x] Technical Documentation Page
 - [ ] Product Landing Page
-- [ ] Personal Portfolio Webpage
+- [ ] Personal Portfolio Webpage *(Legacy Responsive Web Design V8)*
 
 ## About
-
 All projects in this repository are my own implementations of the challenges provided by freeCodeCamp as part of my learning journey.
 
 **freeCodeCamp Profile:** [zycallado](https://www.freecodecamp.org/zycallado)
-
----
-
-**Note:** The web designs in these projects are my attempts to recreate the examples and requirements provided by freeCodeCamp. Each project represents my understanding and application of the concepts I've learned throughout the curriculum.
