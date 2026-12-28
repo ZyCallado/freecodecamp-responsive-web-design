@@ -2,18 +2,18 @@
 
 My solutions for the major projects (i.e., projects previously required as **"Certification Projects"**) in freeCodeCamp's **Responsive Web Design** curriculum.
 
-[freeCodeCamp - Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9/)
+[freeCodeCamp - Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9)
 
 Each project demonstrates core HTML and CSS concepts, focusing on building accessible, responsive web pages that satisfy freeCodeCamp's functional 
 requirements and design specifications.
 
 ## Projects
 A checklist of my progress through the major projects:
-- [x] Survey Form
-- [x] Page of Playing Cards
-- [x] Tribute Page *(Legacy Responsive Web Design V8)*
-- [x] Book Inventory App
-- [x] Technical Documentation Page
+- [x] [Survey Form](https://zycallado.github.io/freecodecamp-responsive-web-design/survey-form)
+- [x] [Page of Playing Cards](https://zycallado.github.io/freecodecamp-responsive-web-design/playing-cards)
+- [x] [Tribute Page](https://zycallado.github.io/freecodecamp-responsive-web-design/tribute-page) *(Legacy Responsive Web Design V8)*
+- [x] [Book Inventory App](https://zycallado.github.io/freecodecamp-responsive-web-design/book-inventory)
+- [x] [Technical Documentation Page](https://zycallado.github.io/freecodecamp-responsive-web-design/technical-documentation)
 - [ ] Product Landing Page
 - [ ] Personal Portfolio Webpage *(Legacy Responsive Web Design V8)*
 
