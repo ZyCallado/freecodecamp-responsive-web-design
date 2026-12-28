@@ -5,7 +5,7 @@
 
 body {
   background-image:
-    linear-gradient(to right, rgb(93 94 156 / 0.8), rgb(93 94 156 / 0.8)), /* Linear-gradient for color overlay */
+    linear-gradient(rgb(93 94 156 / 0.8), rgb(93 94 156 / 0.8)), /* Linear-gradient for color overlay */
     url("https://cdn.freecodecamp.org/testable-projects-fcc/images/survey-form-background.jpeg");
   font-family: Arial, sans-serif;
   color: white;
