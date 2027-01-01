@@ -16,6 +16,7 @@ header {
 
 .nav-link {
   display: block;
+  padding: 0.5em 1.5em;
   text-decoration: none;
 }
 
@@ -47,7 +48,6 @@ code,
 
 #navbar li {
   border-top: 1px solid #4d4e53;
-  padding: 0.5em 1.5em;
 }
 
 /* Main section */
