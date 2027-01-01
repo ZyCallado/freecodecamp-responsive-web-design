@@ -14,12 +14,6 @@ header {
   font-size: 1.8rem;
 }
 
-.nav-link {
-  display: block;
-  padding: 0.5em 1.5em;
-  text-decoration: none;
-}
-
 p,
 li,
 code,
@@ -46,8 +40,11 @@ code,
   border-bottom: 3px solid #4d4e53;
 }
 
-#navbar li {
+.nav-link {
+  display: block;
   border-top: 1px solid #4d4e53;
+  padding: 0.5em 1.5em;
+  text-decoration: none;
 }
 
 /* Main section */
