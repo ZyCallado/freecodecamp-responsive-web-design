@@ -16,8 +16,8 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  width: 260px;
-  height: 340px;
+  width: 16.25rem;
+  height: 21.25rem;
   background-color: #fff;
   border: 1px solid #000;
   border-radius: 10px;
