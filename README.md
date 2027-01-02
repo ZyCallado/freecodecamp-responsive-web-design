@@ -14,7 +14,7 @@ A checklist of my progress through the major projects:
 - [x] [Tribute Page](https://zycallado.github.io/freecodecamp-responsive-web-design/tribute-page) *(Legacy Responsive Web Design V8)*
 - [x] [Book Inventory App](https://zycallado.github.io/freecodecamp-responsive-web-design/book-inventory)
 - [x] [Technical Documentation Page](https://zycallado.github.io/freecodecamp-responsive-web-design/technical-documentation)
-- [ ] Product Landing Page
+- [x] [Product Landing Page](https://zycallado.github.io/freecodecamp-responsive-web-design/product-landing-page)
 - [ ] Personal Portfolio Webpage *(Legacy Responsive Web Design V8)*
 
 ## About
